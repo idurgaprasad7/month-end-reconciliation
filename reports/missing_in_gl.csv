@@ -1,0 +1,36 @@
+ref,value_date,counterparty,amount,exception_type
+REF100080,2026-11-19,Initech,-993.16,Missing in GL
+REF100187,2026-11-19,Initech,1081.1,Missing in GL
+REF100562,2026-11-12,Contoso,-1815.73,Missing in GL
+REF100675,2026-11-03,Stark Parts,-117.51,Missing in GL
+REF100820,2026-11-14,Umbrella,-3236.68,Missing in GL
+REF100924,2026-11-29,Globex,-1162.79,Missing in GL
+REF101043,2026-11-22,Stark Parts,-573.78,Missing in GL
+REF101132,2026-11-18,Globex,-228.53,Missing in GL
+REF101234,2026-11-05,Acme Supply,-596.26,Missing in GL
+REF101452,2026-11-21,Northwind,-219.26,Missing in GL
+REF101509,2026-11-05,Northwind,-932.71,Missing in GL
+REF101546,2026-11-04,Wayne Freight,-782.05,Missing in GL
+REF101702,2026-11-11,Umbrella,-383.13,Missing in GL
+REF101888,2026-11-09,Stark Parts,-330.14,Missing in GL
+REF102008,2026-11-21,Acme Supply,-749.83,Missing in GL
+REF102380,2026-11-30,Wayne Freight,-1619.05,Missing in GL
+REF102389,2026-11-10,Acme Supply,-212.23,Missing in GL
+REF102514,2026-11-12,Umbrella,-437.2,Missing in GL
+REF102999,2026-11-21,Stark Parts,-807.76,Missing in GL
+REF103045,2026-11-28,Globex,-13654.47,Missing in GL
+REF103065,2026-11-21,Initech,-919.58,Missing in GL
+REF103113,2026-11-27,Stark Parts,1222.41,Missing in GL
+REF103207,2026-11-08,Wayne Freight,-3806.91,Missing in GL
+REF103210,2026-11-13,Northwind,1000.56,Missing in GL
+REF103308,2026-11-21,Wayne Freight,2789.6,Missing in GL
+REF103628,2026-11-11,Wayne Freight,4978.15,Missing in GL
+REF103700,2026-11-03,Acme Supply,-483.67,Missing in GL
+REF104078,2026-11-22,Stark Parts,-4675.66,Missing in GL
+REF104227,2026-11-24,Globex,-2728.65,Missing in GL
+REF104268,2026-11-22,Initech,-676.59,Missing in GL
+REF104342,2026-11-19,Stark Parts,1627.96,Missing in GL
+REF104681,2026-11-04,Globex,-1402.1,Missing in GL
+REF104709,2026-11-14,Umbrella,376.24,Missing in GL
+REF104770,2026-11-27,Stark Parts,-1063.35,Missing in GL
+REF104978,2026-11-27,Wayne Freight,246.38,Missing in GL

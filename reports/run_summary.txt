@@ -1,0 +1,12 @@
+   exception_type  items
+  Duplicate in GL     25
+  Missing in bank     40
+    Missing in GL     35
+  Amount mismatch     60
+Timing difference    222
+
+Bank Nov movement -3,204,895.24
+GL Nov movement -3,411,508.66
+Explained 206,613.42
+Unexplained -0.00
+Planted issues caught 100%, extra real timing items 172, false flags 0

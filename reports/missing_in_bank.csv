@@ -1,0 +1,41 @@
+ref,post_date,counterparty,amount,exception_type
+REF100230,2026-11-18,Initech,-1695.59,Missing in bank
+REF100250,2026-11-07,Contoso,-677.17,Missing in bank
+REF100386,2026-11-10,Contoso,-1989.64,Missing in bank
+REF100417,2026-11-26,Stark Parts,395.47,Missing in bank
+REF100424,2026-11-05,Globex,569.7,Missing in bank
+REF101080,2026-11-24,Wayne Freight,-1801.58,Missing in bank
+REF101144,2026-11-19,Northwind,2326.12,Missing in bank
+REF101399,2026-11-10,Acme Supply,-769.55,Missing in bank
+REF101708,2026-11-06,Northwind,184.8,Missing in bank
+REF101830,2026-11-21,Globex,-417.45,Missing in bank
+REF101958,2026-11-23,Umbrella,-1239.71,Missing in bank
+REF101960,2026-11-20,Stark Parts,-1515.53,Missing in bank
+REF102052,2026-11-13,Globex,136.88,Missing in bank
+REF102158,2026-11-19,Initech,-107.58,Missing in bank
+REF102205,2026-11-09,Acme Supply,7834.91,Missing in bank
+REF102624,2026-11-18,Acme Supply,-70.24,Missing in bank
+REF102705,2026-11-04,Umbrella,-3763.88,Missing in bank
+REF102736,2026-11-12,Wayne Freight,476.68,Missing in bank
+REF102857,2026-11-03,Initech,3799.28,Missing in bank
+REF102877,2026-11-16,Contoso,-1012.98,Missing in bank
+REF103049,2026-11-30,Initech,-3599.35,Missing in bank
+REF103163,2026-11-22,Stark Parts,-609.5,Missing in bank
+REF103361,2026-11-24,Globex,-2809.11,Missing in bank
+REF103382,2026-11-27,Stark Parts,-1756.01,Missing in bank
+REF103504,2026-11-06,Umbrella,-514.17,Missing in bank
+REF103703,2026-11-23,Contoso,-1101.71,Missing in bank
+REF103738,2026-11-11,Umbrella,-136.4,Missing in bank
+REF103782,2026-11-23,Acme Supply,710.89,Missing in bank
+REF103843,2026-11-23,Stark Parts,2527.74,Missing in bank
+REF103858,2026-11-22,Northwind,-25821.2,Missing in bank
+REF103945,2026-11-27,Initech,1442.75,Missing in bank
+REF104022,2026-11-11,Globex,172.3,Missing in bank
+REF104143,2026-11-04,Northwind,-1673.13,Missing in bank
+REF104186,2026-11-26,Stark Parts,-684.36,Missing in bank
+REF104212,2026-11-04,Northwind,862.86,Missing in bank
+REF104275,2026-11-05,Contoso,-1336.64,Missing in bank
+REF104526,2026-11-23,Globex,1339.39,Missing in bank
+REF104836,2026-11-15,Contoso,-187.11,Missing in bank
+REF104859,2026-11-16,Globex,8259.09,Missing in bank
+REF104904,2026-11-04,Initech,-1552.04,Missing in bank

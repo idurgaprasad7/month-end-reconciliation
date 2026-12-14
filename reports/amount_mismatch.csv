@@ -1,0 +1,61 @@
+ref,counterparty,gl_amount,bank_amount,difference,exception_type
+REF100053,Initech,-1802.29,-1981.32,-179.03,Amount mismatch
+REF100056,Wayne Freight,-955.99,-969.5,-13.51,Amount mismatch
+REF100166,Umbrella,1778.03,1648.66,-129.37,Amount mismatch
+REF100218,Contoso,-452.01,-410.24,41.77,Amount mismatch
+REF100461,Contoso,-1133.16,-1073.63,59.53,Amount mismatch
+REF100478,Contoso,-1340.76,-1298.48,42.28,Amount mismatch
+REF100579,Wayne Freight,-3329.5,-3083.31,246.19,Amount mismatch
+REF100642,Wayne Freight,5012.6,4706.5,-306.1,Amount mismatch
+REF100881,Stark Parts,-1117.26,-1153.37,-36.11,Amount mismatch
+REF100920,Contoso,572.18,577.88,5.7,Amount mismatch
+REF100983,Initech,1232.84,1129.07,-103.77,Amount mismatch
+REF101027,Wayne Freight,533.41,561.55,28.14,Amount mismatch
+REF101248,Stark Parts,687.18,655.56,-31.62,Amount mismatch
+REF101277,Acme Supply,-232.39,-242.53,-10.14,Amount mismatch
+REF101310,Stark Parts,-1235.61,-1310.37,-74.76,Amount mismatch
+REF101364,Globex,-3088.88,-2890.7,198.18,Amount mismatch
+REF101379,Umbrella,174.73,162.9,-11.83,Amount mismatch
+REF101457,Wayne Freight,684.21,734.45,50.24,Amount mismatch
+REF101503,Initech,4529.39,4139.71,-389.68,Amount mismatch
+REF101535,Globex,-3496.66,-3157.57,339.09,Amount mismatch
+REF101714,Stark Parts,-1062.59,-1103.95,-41.36,Amount mismatch
+REF101815,Initech,-3415.82,-3275.13,140.69,Amount mismatch
+REF101864,Stark Parts,-9589.22,-9969.97,-380.75,Amount mismatch
+REF101912,Northwind,200.25,193.18,-7.07,Amount mismatch
+REF101915,Initech,-406.56,-414.83,-8.27,Amount mismatch
+REF101925,Initech,-173.18,-178.33,-5.15,Amount mismatch
+REF102116,Stark Parts,-1967.82,-1805.91,161.91,Amount mismatch
+REF102130,Umbrella,6562.21,7105.9,543.69,Amount mismatch
+REF102226,Contoso,-1914.0,-1930.99,-16.99,Amount mismatch
+REF102303,Wayne Freight,296.96,289.78,-7.18,Amount mismatch
+REF102352,Contoso,150.3,143.08,-7.22,Amount mismatch
+REF102386,Stark Parts,-272.22,-280.19,-7.97,Amount mismatch
+REF102424,Contoso,-1261.58,-1183.06,78.52,Amount mismatch
+REF102453,Initech,-15771.31,-16764.24,-992.93,Amount mismatch
+REF102478,Umbrella,-676.95,-634.73,42.22,Amount mismatch
+REF102541,Acme Supply,-854.67,-812.17,42.5,Amount mismatch
+REF102615,Initech,-6168.16,-6491.14,-322.98,Amount mismatch
+REF102776,Stark Parts,2046.72,1960.72,-86.0,Amount mismatch
+REF102815,Globex,-183.14,-195.31,-12.17,Amount mismatch
+REF102845,Wayne Freight,2967.97,3246.59,278.62,Amount mismatch
+REF102958,Globex,-242.55,-243.05,-0.5,Amount mismatch
+REF103001,Wayne Freight,-2220.13,-2303.53,-83.4,Amount mismatch
+REF103499,Acme Supply,-273.12,-277.42,-4.3,Amount mismatch
+REF103589,Northwind,2310.92,2432.68,121.76,Amount mismatch
+REF103687,Acme Supply,399.46,365.9,-33.56,Amount mismatch
+REF103718,Wayne Freight,1505.04,1471.82,-33.22,Amount mismatch
+REF103869,Acme Supply,1711.61,1784.36,72.75,Amount mismatch
+REF103896,Acme Supply,-10816.92,-9894.14,922.78,Amount mismatch
+REF103922,Globex,-263.55,-244.03,19.52,Amount mismatch
+REF104112,Initech,-244.0,-257.69,-13.69,Amount mismatch
+REF104361,Globex,-740.9,-771.64,-30.74,Amount mismatch
+REF104364,Contoso,-627.67,-633.44,-5.77,Amount mismatch
+REF104380,Wayne Freight,-179.22,-170.89,8.33,Amount mismatch
+REF104476,Acme Supply,-3588.94,-3824.51,-235.57,Amount mismatch
+REF104527,Umbrella,-583.02,-619.46,-36.44,Amount mismatch
+REF104823,Globex,-940.24,-931.71,8.53,Amount mismatch
+REF104834,Umbrella,1209.01,1250.92,41.91,Amount mismatch
+REF104838,Acme Supply,110.19,120.85,10.66,Amount mismatch
+REF104890,Northwind,-430.53,-446.45,-15.92,Amount mismatch
+REF104927,Contoso,-1287.31,-1164.91,122.4,Amount mismatch
